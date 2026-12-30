@@ -2127,6 +2127,16 @@ public final class SlimefunItemSetup {
                 new SlimefunItemStack(SlimefunItems.RAINBOW_GLAZED_TERRACOTTA, 8).item(), new RainbowTickHandler(ColoredMaterial.GLAZED_TERRACOTTA))
                 .register(plugin);
 
+        new RainbowBlock(itemGroups.magicalGadgets, SlimefunItems.RAINBOW_GLASS_MADILY, RecipeType.ANCIENT_ALTAR,
+                new ItemStack[] {MaterialCompat.stack(XMaterial.LIGHT_BLUE_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.LIME_DYE), MaterialCompat.stack(XMaterial.GLASS), SlimefunItems.ENDER_RUNE.item(), MaterialCompat.stack(XMaterial.GLASS), MaterialCompat.stack(XMaterial.LIME_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.LIGHT_BLUE_DYE)},
+                new SlimefunItemStack(SlimefunItems.RAINBOW_GLASS_MADILY, 2).item(), new RainbowTickHandler(XMaterial.LIME_GLASS.parseMaterial(), XMaterial.LIGHT_BLUE_GLASS.parseMaterial()))
+                .register(plugin);
+
+        new RainbowBlock(itemGroups.magicalGadgets, SlimefunItems.RAINBOW_GLASS_MONEY, RecipeType.ANCIENT_ALTAR,
+                new ItemStack[] {MaterialCompat.stack(XMaterial.RED_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.ORANGE_DYE), MaterialCompat.stack(XMaterial.GLASS), SlimefunItems.ENDER_RUNE.item(), MaterialCompat.stack(XMaterial.GLASS), MaterialCompat.stack(XMaterial.RED_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.ORANGE_DYE)},
+                new SlimefunItemStack(SlimefunItems.RAINBOW_GLASS_MONEY, 2).item(), new RainbowTickHandler(XMaterial.RED_GLASS.parseMaterial(), XMaterial.ORANGE_GLASS.parseMaterial()))
+                .register(plugin);
+
         // Christmas
 
         new RainbowBlock(itemGroups.christmas, SlimefunItems.RAINBOW_WOOL_XMAS, RecipeType.ANCIENT_ALTAR,
