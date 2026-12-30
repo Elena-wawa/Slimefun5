@@ -3138,6 +3138,18 @@ RAINBOW_GLASS_XMAS:
   hide-in-guide: false
   allow-enchanting: true
   allow-disenchanting: true
+RAINBOW_GLASS_MADILY:
+  enabled: true
+  can-be-used-in-workbenches: false
+  hide-in-guide: false
+  allow-enchanting: true
+  allow-disenchanting: true
+RAINBOW_GLASS_MONEY:
+  enabled: true
+  can-be-used-in-workbenches: false
+  hide-in-guide: false
+  allow-enchanting: true
+  allow-disenchanting: true
 RAINBOW_GLASS_PANE_XMAS:
   enabled: true
   can-be-used-in-workbenches: false
