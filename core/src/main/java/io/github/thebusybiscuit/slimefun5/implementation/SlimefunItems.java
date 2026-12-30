@@ -408,6 +408,8 @@ public final class SlimefunItems {
 
     /* Rainbow blocks */
     public static final SlimefunItemStack RAINBOW_WOOL = new SlimefunItemStack("RAINBOW_WOOL", XMaterial.WHITE_WOOL.parseMaterial());
+    public static final SlimefunItemStack RAINBOW_GLASS_MADILY = new SlimefunItemStack("RAINBOW_GLASS_MADILY", XMaterial.CYAN_STAINED_GLASS.parseMaterial());
+    public static final SlimefunItemStack RAINBOW_GLASS_MONEY = new SlimefunItemStack("RAINBOW_GLASS_MONEY", XMaterial.RED_STAINED_GLASS.parseMaterial());
     public static final SlimefunItemStack RAINBOW_GLASS = new SlimefunItemStack("RAINBOW_GLASS", XMaterial.WHITE_STAINED_GLASS.parseMaterial());
     public static final SlimefunItemStack RAINBOW_CLAY = new SlimefunItemStack("RAINBOW_CLAY", XMaterial.WHITE_TERRACOTTA.parseMaterial());
     public static final SlimefunItemStack RAINBOW_GLASS_PANE = new SlimefunItemStack("RAINBOW_GLASS_PANE", XMaterial.WHITE_STAINED_GLASS_PANE.parseMaterial());
