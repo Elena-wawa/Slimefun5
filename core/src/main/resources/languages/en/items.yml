@@ -3172,6 +3172,20 @@ RAINBOW_GLASS_MONEY:
   name: '&5Rainbow Glass &d(MONEY!)'
   type:
   - '&7&oMagical'
+RAINBOW_GLASS_PANE_MONEY:
+  description:
+  - '&dCycles through all Colors of &6WEALTH!'
+  - '&d[&6MONEY Edition&d]'
+  name: '&5Rainbow Glass Pane &d(MONEY!)'
+  type:
+  - '&7&oMagical'
+RAINBOW_GLASS_PANE_MADILY:
+  description:
+  - '&dCycles through all Colors of a Certain Ship!'
+  - '&c[&dMadily Edition&c]'
+  name: '&5Rainbow Glass Pane &d(Madily)'
+  type:
+  - '&7&oMagical'
 RAINBOW_GLASS_PANE:
   description:
   - '&dCycles through all Colors of the Rainbow!'
