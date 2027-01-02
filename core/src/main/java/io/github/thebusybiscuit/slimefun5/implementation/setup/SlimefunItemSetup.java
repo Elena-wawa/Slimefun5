@@ -2136,6 +2136,16 @@ public final class SlimefunItemSetup {
                 new ItemStack[] {MaterialCompat.stack(XMaterial.RED_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.ORANGE_DYE), MaterialCompat.stack(XMaterial.GLASS), SlimefunItems.ENDER_RUNE.item(), MaterialCompat.stack(XMaterial.GLASS), MaterialCompat.stack(XMaterial.RED_DYE), SlimefunItems.REINFORCED_ALLOY_INGOT.item(), MaterialCompat.stack(XMaterial.ORANGE_DYE)},
                 new SlimefunItemStack(SlimefunItems.RAINBOW_GLASS_MONEY, 2).item(), new RainbowTickHandler(XMaterial.RED_STAINED_GLASS.parseMaterial(), XMaterial.ORANGE_STAINED_GLASS.parseMaterial()))
                 .register(plugin);
+        
+        new RainbowBlock(itemGroups.magicalGadgets, SlimefunItems.RAINBOW_GLASS_PANE_MONEY, RecipeType.ENHANCED_CRAFTING_TABLE,
+                new ItemStack[] {SlimefunItems.RAINBOW_GLASS_MONEY.item(), SlimefunItems.RAINBOW_GLASS_MONEY.item(), SlimefunItems.RAINBOW_GLASS_MONEY.item(), SlimefunItems.RAINBOW_GLASS_MONEY.item(), SlimefunItems.RAINBOW_GLASS_MONEY.item(), SlimefunItems.RAINBOW_GLASS_MONEY.item(), null, null, null},
+                new SlimefunItemStack(SlimefunItems.RAINBOW_GLASS_PANE_MONEY, 16).item(), new RainbowTickHandler(XMaterial.RED_STAINED_GLASS_PANE.parseMaterial(), XMaterial.ORANGE_STAINED_GLASS_PANE.parseMaterial()))
+                .register(plugin);
+
+        new RainbowBlock(itemGroups.magicalGadgets, SlimefunItems.RAINBOW_GLASS_PANE_MADILY, RecipeType.ENHANCED_CRAFTING_TABLE,
+                new ItemStack[] {SlimefunItems.RAINBOW_GLASS_MADILY.item(), SlimefunItems.RAINBOW_GLASS_MADILY.item(), SlimefunItems.RAINBOW_GLASS_MADILY.item(), SlimefunItems.RAINBOW_GLASS_MADILY.item(), SlimefunItems.RAINBOW_GLASS_MADILY.item(), SlimefunItems.RAINBOW_GLASS_MADILY.item(), null, null, null},
+                new SlimefunItemStack(SlimefunItems.RAINBOW_GLASS_PANE_MADILY, 16).item(), new RainbowTickHandler(XMaterial.LIME_STAINED_GLASS_PANE.parseMaterial(), XMaterial.LIGHT_BLUE_STAINED_GLASS_PANE.parseMaterial()))
+                .register(plugin);
 
         // Christmas
 
